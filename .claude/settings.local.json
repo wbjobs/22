@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(CI=true npx craco test --watchAll=false src/hook/useDarkMode.test.js 2>&1)"
+    ]
+  }
+}
